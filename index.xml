@@ -92,6 +92,15 @@
       <cd:DetectionRule>
         <cd:MatchExpression>substr(0,3,filename())=="S5P"</cd:MatchExpression>
         <cd:MatchExpression>substr(9,10,filename())=="L2__TCWV__"</cd:MatchExpression>
+        <cd:MatchExpression>substr(60,5,filename())=="_0105"</cd:MatchExpression>
+      </cd:DetectionRule>
+    </cd:ProductDefinition>
+    <cd:ProductDefinition id="L2__TCWV___v2" format="hdf5" version="2">
+      <cd:Description>This definition is based on version 2.0 of the S5P L2 TCWV Product Format Specification S5P-DLR-L2-PFS-TCWV</cd:Description>
+      <cd:DetectionRule>
+        <cd:MatchExpression>substr(0,3,filename())=="S5P"</cd:MatchExpression>
+        <cd:MatchExpression>substr(9,10,filename())=="L2__TCWV__"</cd:MatchExpression>
+        <cd:MatchExpression>substr(60,3,filename())=="_02"</cd:MatchExpression>
       </cd:DetectionRule>
     </cd:ProductDefinition>
   </cd:ProductType>
