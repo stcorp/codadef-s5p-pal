@@ -1008,7 +1008,7 @@
                         </cd:Float>
                       </cd:Array>
                     </cd:Attribute>
-                    <cd:Dimension>1</cd:Dimension>
+                    <cd:Dimension><![CDATA[$time]]></cd:Dimension>
                     <cd:Dimension><![CDATA[$scanline]]></cd:Dimension>
                     <cd:Float>
                       <cd:NativeType>float</cd:NativeType>
@@ -1056,7 +1056,7 @@
                         </cd:Float>
                       </cd:Array>
                     </cd:Attribute>
-                    <cd:Dimension>1</cd:Dimension>
+                    <cd:Dimension><![CDATA[$time]]></cd:Dimension>
                     <cd:Dimension><![CDATA[$scanline]]></cd:Dimension>
                     <cd:Float>
                       <cd:NativeType>float</cd:NativeType>
@@ -1104,7 +1104,7 @@
                         </cd:Float>
                       </cd:Array>
                     </cd:Attribute>
-                    <cd:Dimension>1</cd:Dimension>
+                    <cd:Dimension><![CDATA[$time]]></cd:Dimension>
                     <cd:Dimension><![CDATA[$scanline]]></cd:Dimension>
                     <cd:Float>
                       <cd:NativeType>float</cd:NativeType>
@@ -1149,7 +1149,7 @@
                         </cd:Float>
                       </cd:Array>
                     </cd:Attribute>
-                    <cd:Dimension>1</cd:Dimension>
+                    <cd:Dimension><![CDATA[$time]]></cd:Dimension>
                     <cd:Dimension><![CDATA[$scanline]]></cd:Dimension>
                     <cd:Float>
                       <cd:NativeType>float</cd:NativeType>
@@ -1742,7 +1742,7 @@
                 <cd:LittleEndian/>
               </cd:Integer>
             </cd:Attribute>
-            <cd:Dimension>4</cd:Dimension>
+            <cd:Dimension><![CDATA[$corner]]></cd:Dimension>
             <cd:Float>
               <cd:NativeType>float</cd:NativeType>
             </cd:Float>
@@ -1771,7 +1771,7 @@
             <cd:Attribute name="long_name">
               <cd:Text/>
             </cd:Attribute>
-            <cd:Dimension>1</cd:Dimension>
+            <cd:Dimension><![CDATA[$time]]></cd:Dimension>
             <cd:Dimension><![CDATA[$scanline]]></cd:Dimension>
             <cd:Integer>
               <cd:NativeType>int32</cd:NativeType>
@@ -1860,7 +1860,7 @@
                 </cd:Float>
               </cd:Array>
             </cd:Attribute>
-            <cd:Dimension>1</cd:Dimension>
+            <cd:Dimension><![CDATA[$time]]></cd:Dimension>
             <cd:Dimension><![CDATA[$scanline]]></cd:Dimension>
             <cd:Dimension><![CDATA[$ground_pixel]]></cd:Dimension>
             <cd:Float>
@@ -1882,7 +1882,7 @@
                 <cd:LittleEndian/>
               </cd:Integer>
             </cd:Attribute>
-            <cd:Dimension>60</cd:Dimension>
+            <cd:Dimension><![CDATA[$layer]]></cd:Dimension>
             <cd:Float>
               <cd:NativeType>float</cd:NativeType>
             </cd:Float>
@@ -1932,7 +1932,7 @@
                 </cd:Float>
               </cd:Array>
             </cd:Attribute>
-            <cd:Dimension>1</cd:Dimension>
+            <cd:Dimension><![CDATA[$time]]></cd:Dimension>
             <cd:Dimension><![CDATA[$scanline]]></cd:Dimension>
             <cd:Dimension><![CDATA[$ground_pixel]]></cd:Dimension>
             <cd:Float>
@@ -1954,7 +1954,7 @@
                 <cd:LittleEndian/>
               </cd:Integer>
             </cd:Attribute>
-            <cd:Dimension>5</cd:Dimension>
+            <cd:Dimension><![CDATA[$polynomial_coefficients]]></cd:Dimension>
             <cd:Float>
               <cd:NativeType>float</cd:NativeType>
             </cd:Float>
@@ -2022,7 +2022,7 @@
                 </cd:Integer>
               </cd:Array>
             </cd:Attribute>
-            <cd:Dimension>1</cd:Dimension>
+            <cd:Dimension><![CDATA[$time]]></cd:Dimension>
             <cd:Dimension><![CDATA[$scanline]]></cd:Dimension>
             <cd:Dimension><![CDATA[$ground_pixel]]></cd:Dimension>
             <cd:Integer>
@@ -2107,7 +2107,7 @@
             <cd:Attribute name="axis">
               <cd:Text/>
             </cd:Attribute>
-            <cd:Dimension>1</cd:Dimension>
+            <cd:Dimension><![CDATA[$time]]></cd:Dimension>
             <cd:Integer>
               <cd:NativeType>int32</cd:NativeType>
             </cd:Integer>
@@ -2142,7 +2142,7 @@
             <cd:Attribute name="coordinates">
               <cd:Text/>
             </cd:Attribute>
-            <cd:Dimension>1</cd:Dimension>
+            <cd:Dimension><![CDATA[$time]]></cd:Dimension>
             <cd:Dimension><![CDATA[$scanline]]></cd:Dimension>
             <cd:Dimension><![CDATA[$ground_pixel]]></cd:Dimension>
             <cd:Float>
@@ -2179,7 +2179,7 @@
             <cd:Attribute name="coordinates">
               <cd:Text/>
             </cd:Attribute>
-            <cd:Dimension>1</cd:Dimension>
+            <cd:Dimension><![CDATA[$time]]></cd:Dimension>
             <cd:Dimension><![CDATA[$scanline]]></cd:Dimension>
             <cd:Dimension><![CDATA[$ground_pixel]]></cd:Dimension>
             <cd:Float>
